@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Full Backup Log</title>
+<style>pre {font:inherit; margin:0; white-space:pre-wrap; overflow-wrap:anywhere} a {color:#7dd3fc}
+body {
+    background-color: black;
+    color: #ffffff;
+    font-family: 'FiraCode Nerd Font', monospace;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+</style>
+</head><body>
+<pre>
+
+▁ ▂ ▄ ▅ ▆ ▇ █ [ Full System Backup ] █ ▇ ▆ ▅ ▄ ▂ ▁
+--------------------------------------------------
+-=Start: 06.12.2026 16:22:12
+-=Quellen: [root:] / ; /boot [home:] /home/lennart
+-=Ziel-Mount: /mnt/SSD2
+--------------------------------------------------
+ ▌│█║▌║▌║ [ (c)2026 LENNART MARTENS ] ║▌║▌║█│▌
+<span style="color:aqua;">Update/Upgrade per Parameter übersprungen.</span>
+<span style="font-weight:bold;color:#3333FF;">-------------------------------------------------------------</span>
+<span style="font-weight:bold;color:#3333FF;">▀▄▀▄▀▄ [ 1/4: Bereite System für das Backup vor ... ] ▄▀▄▀▄▀</span>
+<span style="font-weight:bold;color:#3333FF;">-------------------------------------------------------------</span>
+<span style="font-weight:bold;color:fuchsia;">Stoppe User-Dienst: rclone-gdrive.service</span>
+<span style="font-weight:bold;color:lime;">OK: rclone-gdrive.service gestoppt, Mount ausgehängt.</span>
+<span style="font-weight:bold;color:fuchsia;">Stoppe User-Dienst: rclone-magentacloud.service</span>
+<span style="font-weight:bold;color:lime;">OK: rclone-magentacloud.service gestoppt, Mount ausgehängt.</span>
+<span style="font-weight:bold;color:fuchsia;">Deaktiviere Gnome Extension: GSConnect</span>
+
+
+Prüfe, ob Firefox noch läuft ...
+Firefox läuft nicht.
+
+
+<span style="font-weight:bold;color:fuchsia;">Stoppe User-Dienst: localsearch-3.service</span>
+<span style="font-weight:bold;color:lime;">OK: localsearch-3.service gestoppt.</span>
+<span style="font-weight:bold;color:lime;">OK: localsearch-3-control.service gestoppt.</span>
+<span style="font-weight:bold;color:lime;">OK: tracker-miner-fs-3.service gestoppt.</span>
+<span style="font-weight:bold;color:lime;">OK: evolution-source-registry.service gestoppt.</span>
+<span style="font-weight:bold;color:lime;">OK: evolution-addressbook-factory.service gestoppt.</span>
+<span style="font-weight:bold;color:lime;">OK: evolution-calendar-factory.service gestoppt.</span>
+
+<span style="color:aqua;">Bereinige User-Cache ...</span>
+  Verzeichnis gelöscht: ibus
+  Verzeichnis gelöscht: gsconnect
+  Verzeichnis gelöscht: font-manager
+  Verzeichnis gelöscht: fontconfig
+  Verzeichnis gelöscht: geocode-glib
+  Verzeichnis gelöscht: gstreamer-1.0
+  Verzeichnis gelöscht: gtk-4.0
+  Verzeichnis gelöscht: libgweather
+  Verzeichnis gelöscht: mesa_shader_cache
+  Verzeichnis gelöscht: radv_builtin_shaders
+  Verzeichnis gelöscht: thumbnails
+  Verzeichnis gelöscht: gnome-software
+  Verzeichnis gelöscht: oh-my-posh
+  Verzeichnis gelöscht: glycin
+  Verzeichnis gelöscht: gnome-desktop-thumbnailer
+  Verzeichnis gelöscht: deno
+  Verzeichnis gelöscht: go-build
+  Verzeichnis gelöscht: mozilla
+  Verzeichnis gelöscht: mpv
+  Verzeichnis gelöscht: flatpak
+  Verzeichnis gelöscht: yay
+  Verzeichnis gelöscht: kitty
+  Datei gelöscht: event-sound-cache.tdb.291eb7f13f7e4b79a1948de5507e25ec.x86_64-pc-linux-gnu
+<span style="font-weight:bold;color:lime;">User-Cache-Bereinigung abgeschlossen.</span>
+
+<span style="color:aqua;">Bereinige Root-Cache ...</span>
+  Verzeichnis gelöscht: oh-my-posh
+<span style="font-weight:bold;color:lime;">Root-Cache-Bereinigung abgeschlossen.</span>
+
+
+<span style="font-weight:bold;color:lime;">Vorbereitung erfolgreich abgeschlossen.</span>
+<span style="color:aqua;">System ist für das Backup vorbereitet.</span>
+
+<span style="color:aqua;">Prüfe Backup-SSD unter /mnt/SSD2 ...</span>
+<span style="color:aqua;">Prüfe und aktiviere gegebenenfalls den Datenträger ...</span>
+<span style="font-weight:bold;color:lime;">Backup-SSD erfolgreich eingehängt und überprüft.</span>
+<span style="font-weight:bold;color:fuchsia;">UUID: 578d9f31-f7d3-4ded-b0de-9be0464516bb</span>
+<span style="font-weight:bold;color:fuchsia;">Dateisystem: ext4</span>
+<span style="font-weight:bold;color:fuchsia;">Freier Speicher: 107 GB</span>
+<span style="font-weight:bold;color:#3333FF;">---------------------------------------------------------</span>
+<span style="font-weight:bold;color:#3333FF;">▀▄▀▄▀▄ [ 2/4: Sichere Root - Dateisystem / ... ] ▄▀▄▀▄▀</span>
+<span style="font-weight:bold;color:#3333FF;">---------------------------------------------------------</span>
+<span style="font-weight:bold;color:lime;">Root-Backup erfolgreich.</span>
+<span style="font-weight:bold;color:#3333FF;">----------------------------------------------------------</span>
+<span style="font-weight:bold;color:#3333FF;">▀▄▀▄▀▄ [ 3/4: Sichere EFI - Partition /boot ... ] ▄▀▄▀▄▀</span>
+<span style="font-weight:bold;color:#3333FF;">----------------------------------------------------------</span>
+<span style="font-weight:bold;color:lime;">EFI-Backup erfolgreich.</span>
+<span style="font-weight:bold;color:#3333FF;">---------------------------------------------------------------------</span>
+<span style="font-weight:bold;color:#3333FF;">▀▄▀▄▀▄ [ 4/4: Sichere Home - Verzeichnis /home/lennart ... ] ▄▀▄▀▄▀</span>
+<span style="font-weight:bold;color:#3333FF;">---------------------------------------------------------------------</span>
+<span style="font-weight:bold;color:lime;">Home-Backup erfolgreich.</span>
+
+==========================================================
+         ˙·٠•●♥ [ ROOT-DATEISYSTEM / ] ♥●•٠·˙
+==========================================================
+
+sending incremental file list
+</pre>
+<a href="fullbackup_06-12-2026_16-22.7z" download="fullbackup_06-12-2026_16-22.7z">Dateilisten-Archiv herunterladen (fullbackup_06-12-2026_16-22.7z)</a><br>
+(system_files_06-12-2026_16-22.txt &bull; 155.542 Einträge)
+<div>
+<br>
+<strong style="color:lime; font-size:12px;"><u>-=Rsync: Symbol - Legende=-</u><br></strong>
+<span style="display:inline-block; min-width:260px; margin-right:30px;">
+<strong style="color:fuchsia;">Aktion:</strong>
+<code style="color:aqua;">&gt;</code> = Übertragen
+&nbsp; <code style="color:aqua;">.</code> = Keine Änderung
+</span>
+<span style="display:inline-block; min-width:220px;">
+<strong style="color:fuchsia;">Typ:</strong>
+<code style="color:aqua;">f</code> = Datei
+&nbsp; <code style="color:aqua;">d</code> = Verzeichnis
+</span>
+<div style="margin-top:5px;">
+<strong style="color:fuchsia;">Wichtigste Attribute:</strong>
+&nbsp; <code style="color:aqua;">t</code> = Zeitstempel
+&nbsp; <code style="color:aqua;">c</code> = Inhalt
+&nbsp; <code style="color:aqua;">s</code> = Größe
+&nbsp; <code style="color:aqua;">p</code> = Rechte
+</div>
+</div>
+<pre>
+
+Number of files: 856.284 (reg: 656.179, dir: 52.134, link: 147.963, dev: 1, special: 7)
+Number of created files: 66.761 (reg: 53.995, dir: 7.959, link: 4.807)
+Number of deleted files: 66.365 (reg: 53.657, dir: 7.951, link: 4.757)
+Number of regular files transferred: 48.526
+Total file size: 31.6GB
+Total transferred file size: 4.23GB
+Literal data: 4.23GB
+Number of 4 KiB logical blocks touched: 1.043.646
+Matched data: 0B
+File list size: 16.4MB
+File list generation time: 0,001 seconds
+File list transfer time: 0,000 seconds
+Total bytes sent: 4.27GB
+Total bytes received: 4.01MB
+
+sent 4.27GB  received 4.01MB  81.5MB/sec
+total size is 31.6GB  speedup is 7,40
+
+==========================================================
+        ˙·٠•●♥ [ EFI-PARTITION /boot ] ♥●•٠·˙
+==========================================================
+
+sending incremental file list
+</pre>
+<a href="fullbackup_06-12-2026_16-22.7z" download="fullbackup_06-12-2026_16-22.7z">Dateilisten-Archiv herunterladen (fullbackup_06-12-2026_16-22.7z)</a><br>
+(boot_files_06-12-2026_16-22.txt &bull; 2 Einträge)
+<pre>
+
+Number of files: 27 (reg: 21, dir: 6)
+Number of created files: 0
+Number of deleted files: 0
+Number of regular files transferred: 2
+Total file size: 102MB
+Total transferred file size: 28.7MB
+Literal data: 28.7MB
+Number of 4 KiB logical blocks touched: 7.011
+Matched data: 0B
+File list size: 0B
+File list generation time: 0,001 seconds
+File list transfer time: 0,000 seconds
+Total bytes sent: 28.7MB
+Total bytes received: 58B
+
+sent 28.7MB  received 58B  57.4MB/sec
+total size is 102MB  speedup is 3,55
+
+==========================================================
+    ˙·٠•●♥ [ HOME-VERZEICHNIS /home/lennart ] ♥●•٠·˙
+==========================================================
+
+sending incremental file list
+</pre>
+<a href="fullbackup_06-12-2026_16-22.7z" download="fullbackup_06-12-2026_16-22.7z">Dateilisten-Archiv herunterladen (fullbackup_06-12-2026_16-22.7z)</a><br>
+(home_files_06-12-2026_16-22.txt &bull; 1.753 Einträge)
+<pre>
+
+Number of files: 749.133 (reg: 623.515, dir: 121.203, link: 4.413, special: 2)
+Number of created files: 872 (reg: 492, dir: 380)
+Number of deleted files: 153 (reg: 140, dir: 12, link: 1)
+Number of regular files transferred: 897
+Total file size: 60.2GB
+Total transferred file size: 531MB
+Literal data: 531MB
+Number of 4 KiB logical blocks touched: 126.250
+Matched data: 0B
+File list size: 5.31MB
+File list generation time: 0,001 seconds
+File list transfer time: 0,000 seconds
+Total bytes sent: 558MB
+Total bytes received: 146KB
+
+sent 558MB  received 146KB  6.09MB/sec
+total size is 60.2GB  speedup is 107,97
+
+<span style="font-weight:bold;color:lime;">°·.¸.·°¯°·.¸.·°¯°·.¸.-&gt; [ GESAMTSTATUS: ALLE BACKUPS ERFOLGREICH! ] &lt;-.¸.·°¯°·.¸.·°¯°·.¸.·°</span>
+
+•♥•♥•♥•♥•♥ [ Ende: 06.12.2026 16:24:42 ] ♥•♥•♥•♥•♥•
+
+</pre>
+</body></html>
